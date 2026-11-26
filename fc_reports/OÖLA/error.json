@@ -1,4 +1,6 @@
 [
+{"directory":"/data/lb-00101","filename":"Thumbs.db","severity":"INFO","errorType":"SystemFile","errorMessage":"File removed"},
+{"directory":"/data/lb-00112","filename":"Thumbs.db","severity":"INFO","errorType":"SystemFile","errorMessage":"File removed"},
 {"directory":"/data","filename":"lb-00149","severity":"ERROR","errorType":"Empty directory","errorMessage":""},
 {"directory":"/data","filename":"lb-00150","severity":"ERROR","errorType":"Empty directory","errorMessage":""},
 {"directory":"/data","filename":"lb-00147","severity":"ERROR","errorType":"Empty directory","errorMessage":""},
